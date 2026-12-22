@@ -5,6 +5,9 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
   base: '/Earth/',
   plugins: [react(), tailwindcss()],
+  resolve: {
+    dedupe: ['three'],
+  },
   build: {
     outDir: 'dist',
     sourcemap: false,
